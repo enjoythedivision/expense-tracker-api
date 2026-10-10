@@ -31,6 +31,7 @@ app.MapPut("/expenses/{id}", async (int id, Expense inputExpense, ExpenseDb db) 
     expense.Title = inputExpense.Title;
     expense.Amount = inputExpense.Amount;
     expense.Category = inputExpense.Category;
+    expense.Date = inputExpense.Date;
 
     await db.SaveChangesAsync();
 
