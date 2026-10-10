@@ -3,8 +3,8 @@
     public class Expense
     {
         public int Id { get; set; }
-        public string Title { get; set; }
-        public float Amount { get; set; }
-        public string Category { get; set; }
-        public DateOnly Date { get; set; }    }
+        public required string Title { get; set; }
+        public required float Amount { get; set; }
+        public required string Category { get; set; }
+        public required DateOnly Date { get; set; }    }
 }
