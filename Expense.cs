@@ -6,6 +6,5 @@
         public string Title { get; set; }
         public float Amount { get; set; }
         public string Category { get; set; }
-        public DateTime Date { get; set; } = DateTime.Now;
-    }
+        public DateOnly Date { get; set; }    }
 }
