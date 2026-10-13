@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "BRVJKFxgkAI=",
+  "dgSpecHash": "KZeLx46MMPk=",
   "success": true,
-  "projectFilePath": "/Users/maria/Projects/ExpenseTrackerApi/ExpenseTrackerApi.csproj",
+  "projectFilePath": "C:\\Users\\Aorus\\Desktop\\my\\ExpenseTrackerApi\\ExpenseTrackerApi.csproj",
   "expectedPackageFiles": [
-    "/Users/maria/.nuget/packages/microsoft.aspnetcore.openapi/10.0.11/microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
-    "/Users/maria/.nuget/packages/microsoft.entityframeworkcore/10.0.12/microsoft.entityframeworkcore.10.0.12.nupkg.sha512",
-    "/Users/maria/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.12/microsoft.entityframeworkcore.abstractions.10.0.12.nupkg.sha512",
-    "/Users/maria/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.12/microsoft.entityframeworkcore.analyzers.10.0.12.nupkg.sha512",
-    "/Users/maria/.nuget/packages/microsoft.entityframeworkcore.inmemory/10.0.12/microsoft.entityframeworkcore.inmemory.10.0.12.nupkg.sha512",
-    "/Users/maria/.nuget/packages/microsoft.openapi/2.7.5/microsoft.openapi.2.7.5.nupkg.sha512"
+    "C:\\Users\\Aorus\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.11\\microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
+    "C:\\Users\\Aorus\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.12\\microsoft.entityframeworkcore.10.0.12.nupkg.sha512",
+    "C:\\Users\\Aorus\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.12\\microsoft.entityframeworkcore.abstractions.10.0.12.nupkg.sha512",
+    "C:\\Users\\Aorus\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.12\\microsoft.entityframeworkcore.analyzers.10.0.12.nupkg.sha512",
+    "C:\\Users\\Aorus\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.12\\microsoft.entityframeworkcore.inmemory.10.0.12.nupkg.sha512",
+    "C:\\Users\\Aorus\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512"
   ],
   "logs": []
 }
